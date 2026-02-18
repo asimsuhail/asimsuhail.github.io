@@ -1,63 +1,115 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Your Name | Full Stack Developer</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Full Stack Developer building scalable web applications and modern digital experiences.">
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <title>Your Name | Backend Engineer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Backend-focused Software Engineer specializing in scalable APIs, system design, and production-grade applications.">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-  <h1>Your Name</h1>
-  <p>Full Stack Developer | Problem Solver | Tech Enthusiast</p>
-  <div class="buttons">
-    <a href="#projects" class="btn">View Projects</a>
-    <a href="resume.pdf" class="btn secondary">Download CV</a>
-  </div>
+<nav class="navbar">
+    <div class="logo">YourName.dev</div>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+    <h1>Backend Engineer</h1>
+    <p>
+        I design and build scalable REST APIs, multi-tenant systems, and production-ready backend architectures 
+        with strong foundations in data structures and system design.
+    </p>
+    <div class="hero-buttons">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="resume.pdf" class="btn secondary">Download CV</a>
+    </div>
 </header>
 
-<section id="about">
-  <h2>About Me</h2>
-  <p>
-    I build scalable, high-performance web applications using modern technologies.
-    Passionate about solving real-world problems with clean and efficient code.
-  </p>
+<section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+        Software Engineer with professional experience building SaaS products, mobile integrations,
+        and scalable backend systems. Strong in Python, Flask, PHP, and database design.
+        Passionate about writing clean, maintainable code and making strong architectural decisions.
+    </p>
+
+    <div class="skills">
+        <div>
+            <h3>Languages</h3>
+            <p>Python, JavaScript, C++, PHP, SQL</p>
+        </div>
+        <div>
+            <h3>Backend</h3>
+            <p>Flask, Django, REST APIs, Multi-Tenant Architecture</p>
+        </div>
+        <div>
+            <h3>DevOps & Tools</h3>
+            <p>Docker, Jenkins (CI/CD), Git, Postman</p>
+        </div>
+        <div>
+            <h3>Core Concepts</h3>
+            <p>Data Structures, Algorithms, OOP, MVC, System Design</p>
+        </div>
+    </div>
 </section>
 
-<section id="projects">
-  <h2>Projects</h2>
+<section id="experience" class="section dark">
+    <h2>Professional Experience</h2>
 
-  <div class="project">
-    <h3>E-Commerce Platform</h3>
-    <p>Full-stack e-commerce app with authentication, payments, and admin dashboard.</p>
-    <p><strong>Tech:</strong> React, Node.js, MongoDB</p>
-  </div>
-
-  <div class="project">
-    <h3>Task Management System</h3>
-    <p>Productivity tool with real-time updates and user collaboration.</p>
-    <p><strong>Tech:</strong> Next.js, Firebase</p>
-  </div>
-
-  <div class="project">
-    <h3>Portfolio Template</h3>
-    <p>Minimal and responsive developer portfolio template.</p>
-    <p><strong>Tech:</strong> HTML, CSS</p>
-  </div>
-
+    <div class="card">
+        <h3>Software Engineer — Patronecs</h3>
+        <ul>
+            <li>Designed and deployed 4 production-grade mobile applications with API integrations.</li>
+            <li>Implemented scalable multi-tenant backend architecture improving system maintainability.</li>
+            <li>Integrated third-party services including RevenueCat and Jitsi.</li>
+            <li>Mentored junior developers in clean architecture and testing practices.</li>
+            <li>Worked in Agile environment with sprint planning and CI/CD pipelines.</li>
+        </ul>
+    </div>
 </section>
 
-<section id="contact">
-  <h2>Contact</h2>
-  <p>Email: your@email.com</p>
-  <p>GitHub: github.com/yourusername</p>
-  <p>LinkedIn: linkedin.com/in/yourname</p>
+<section id="projects" class="section">
+    <h2>Key Projects</h2>
+
+    <div class="card">
+        <h3>Food Share App</h3>
+        <p>
+            Backend-powered poverty-alleviation platform built with Django REST APIs and Firebase integration.
+        </p>
+        <ul>
+            <li>Designed RESTful APIs for donation tracking and user management.</li>
+            <li>Implemented MVC architecture with 85%+ unit test coverage.</li>
+            <li>Optimized database queries for performance and scalability.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Compiler Parser (C++)</h3>
+        <p>
+            Built shift-reduce parser applying compiler design and formal language theory.
+        </p>
+        <ul>
+            <li>Implemented tokenization and syntax validation.</li>
+            <li>Evaluated arithmetic expressions efficiently.</li>
+        </ul>
+    </div>
+</section>
+
+<section id="contact" class="section dark">
+    <h2>Contact</h2>
+    <p>Email: your@email.com</p>
+    <p>GitHub: github.com/yourusername</p>
+    <p>LinkedIn: linkedin.com/in/yourname</p>
 </section>
 
 <footer>
-  <p>© 2026 Your Name. All rights reserved.</p>
+    <p>© 2026 Your Name — Backend Engineer</p>
 </footer>
 
 </body>
